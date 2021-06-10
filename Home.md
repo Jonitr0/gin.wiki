@@ -9,9 +9,9 @@ gradle build
 
 gradle copyToLib
 
-gradle test
+`gradle test`
 
-javac -cp /home/khaled/gin/build/gin.jar /home/khaled/gin/examples/TriangleTest.java /home/khaled/gin/examples/Triangle.java
+`javac -cp /home/khaled/gin/build/gin.jar /home/khaled/gin/examples/TriangleTest.java /home/khaled/gin/examples/Triangle.java`
 
 java -jar build/gin.jar -cp /home/michael/workspace/SEII/ginproject/gin/examples/unittests -f examples/triangle/Triangle.java  -m "classifyTriangle(int,int,int)" -et STATEMENT
 
@@ -20,6 +20,7 @@ java -jar build/gin.jar -cp /home/michael/workspace/SEII/ginproject/gin/examples
 
 ## wichtige links:
 http://geneticimprovementofsoftware.com/slides/PPSN2020_GItutorial.pdf
+
 http://geneticimprovementofsoftware.com/paper_pdfs/E-24667.pdf
 
 
