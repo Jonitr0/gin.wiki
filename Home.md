@@ -20,6 +20,7 @@ java -jar build/gin.jar -cp /home/michael/workspace/SEII/ginproject/gin/examples
 
 ## wichtige links:
 http://geneticimprovementofsoftware.com/slides/PPSN2020_GItutorial.pdf
+http://geneticimprovementofsoftware.com/paper_pdfs/E-24667.pdf
 
 
 
