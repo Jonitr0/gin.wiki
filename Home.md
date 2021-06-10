@@ -5,9 +5,9 @@ Welcome to the gin wiki!
 https://www.dropbox.com/s/1zpsr0vb244jqwb/gin.zip?dl=0
 
 2. Im Pfad führe dieses Kommando aus
-gradle build
+`gradle build`
 
-gradle copyToLib
+`gradle copyToLib`
 
 `gradle test`
 
