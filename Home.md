@@ -1,0 +1,25 @@
+Welcome to the gin wiki!
+###Gin installieren###
+1. download und entpacken aus diesem Link.
+https://www.dropbox.com/s/1zpsr0vb244jqwb/gin.zip?dl=0
+2.Im Pfad führe dieses Kommando aus
+gradle build
+
+gradle copyToLib
+
+gradle test
+
+javac -cp /home/khaled/gin/build/gin.jar /home/khaled/gin/examples/TriangleTest.java /home/khaled/gin/examples/Triangle.java
+
+java -jar build/gin.jar -cp /home/michael/workspace/SEII/ginproject/gin/examples/unittests -f examples/triangle/Triangle.java  -m "classifyTriangle(int,int,int)" -et STATEMENT
+
+
+
+
+##wichtige links:##
+http://geneticimprovementofsoftware.com/slides/PPSN2020_GItutorial.pdf
+
+
+
+
+
