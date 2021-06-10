@@ -1,8 +1,10 @@
 Welcome to the gin wiki!
-###Gin installieren###
+##  Gin installieren 
 1. download und entpacken aus diesem Link.
+
 https://www.dropbox.com/s/1zpsr0vb244jqwb/gin.zip?dl=0
-2.Im Pfad führe dieses Kommando aus
+
+2. Im Pfad führe dieses Kommando aus
 gradle build
 
 gradle copyToLib
@@ -16,7 +18,7 @@ java -jar build/gin.jar -cp /home/michael/workspace/SEII/ginproject/gin/examples
 
 
 
-##wichtige links:##
+## wichtige links:
 http://geneticimprovementofsoftware.com/slides/PPSN2020_GItutorial.pdf
 
 
