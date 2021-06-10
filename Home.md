@@ -24,6 +24,8 @@ http://geneticimprovementofsoftware.com/slides/PPSN2020_GItutorial.pdf
 
 http://geneticimprovementofsoftware.com/paper_pdfs/E-24667.pdf
 
+https://github.com/SOLAR-group/ssbseChallenge2019
+
 
 
 
