@@ -16,6 +16,9 @@ https://www.dropbox.com/s/1zpsr0vb244jqwb/gin.zip?dl=0
 
 `java -jar build/gin.jar -cp /home/michael/workspace/SEII/ginproject/gin/examples/unittests -f examples/triangle/Triangle.java  -m "classifyTriangle(int,int,int)" -et STATEMENT`
 
+Test transplant edits
+`java -jar build/gin.jar -cp examples/unittests -f examples/triangle/Triangle.java  -m "classifyTriangle(int,int,int)" -et TRANSPLANT_STATEMENT -ds "TriangleDonor.java"`
+
 
 
 
