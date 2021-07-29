@@ -24,6 +24,9 @@ Run GP stuff
 
 `java -cp build/gin.jar gin.util.GPRuntime -d examples/multiply/ -c examples/multiply/ -m examples/multiply/method_file.csv -et LINE -o examples/multiply/results.csv`
 
+Run GP with donor file
+
+`java -cp build/gin.jar gin.util.GPRuntime  -c examples/multiply/ -m examples/multiply/method_file.csv -o examples/multiply/results.csv -ds examples/multiply/ -et gin.edit.transplant.ReplaceWithTransplantLine`
 
 ## wichtige links:
 http://geneticimprovementofsoftware.com/slides/PPSN2020_GItutorial.pdf
